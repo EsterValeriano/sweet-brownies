@@ -201,3 +201,12 @@ button:hover{
     box-shadow:0 25px 60px rgba(0,0,0,.15);
 
 }
+
+section{
+    padding:80px;
+    text-align:center;
+}
+
+section h2{
+    margin-bottom:20px;
+}
