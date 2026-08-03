@@ -4,209 +4,208 @@
     box-sizing:border-box;
 }
 
-body{
-
-    background:#FFF8F4;
-
-    color:#7e5a48;
-
-    font-family:'Poppins',sans-serif;
-
-    overflow-x:hidden;
-
+html{
+    scroll-behavior:smooth;
 }
 
-.blur{
-
-    position:fixed;
-
-    width:500px;
-
-    height:500px;
-
-    background:#F2E4DA;
-
-    border-radius:50%;
-
-    filter:blur(120px);
-
-    left:-180px;
-
-    top:-180px;
-
-    z-index:-1;
-
+body{
+    font-family:'Poppins', sans-serif;
+    background:#fff8f3;
+    color:#4b2e2e;
 }
 
 header{
-
     width:100%;
-
-    padding:30px 8%;
-
+    background:#5c3a21;
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
 }
 
 .container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
 
     display:flex;
-
     justify-content:space-between;
-
     align-items:center;
-
 }
 
 .logo{
-
-    font-family:'Playfair Display',serif;
-
-    font-size:42px;
-
-}
-
-nav{
-
-    display:flex;
-
-    gap:40px;
-
+    color:white;
+    font-family:'Playfair Display', serif;
+    font-size:32px;
 }
 
 nav a{
-
+    color:white;
     text-decoration:none;
-
-    color:#5E4335;
-
+    margin-left:25px;
     font-weight:500;
-
     transition:.3s;
-
 }
 
 nav a:hover{
-
-    color:#C89C6D;
-
+    color:#ffd7a0;
 }
 
 .hero{
 
-    width:100%;
-
-    min-height:85vh;
-
-    padding:40px 8%;
-
+    width:90%;
+    max-width:1200px;
+    margin:70px auto;
     display:flex;
-
-    justify-content:space-between;
-
     align-items:center;
-
-    gap:70px;
-
+    justify-content:space-between;
+    gap:60px;
+    flex-wrap:wrap;
 }
 
 .texto{
+    flex:1;
+}
 
-    width:50%;
+.tag{
+    display:inline-block;
+    background:#e8c79d;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:14px;
+    margin-bottom:20px;
 
 }
 
-.estrela{
-
-    color:#C89C6D;
-
-    font-size:15px;
-
-    letter-spacing:2px;
-
-    text-transform:uppercase;
+.texto h1{
+    font-family:'Playfair Display', serif;
+    font-size:50px;
+    line-height:1.2;
+    margin-bottom:20px;
 
 }
 
-h1{
-
-    font-family:'Playfair Display',serif;
-
-    font-size:62px;
-
-    line-height:1.15;
-
-    margin:20px 0;
-
-}
-
-p{
-
-    color:#7A665A;
-
-    font-size:18px;
-
-    line-height:1.9;
-
-    max-width:520px;
+.texto p{
+    color:#6d5b4f;
+    line-height:1.8;
+    margin-bottom:30px;
 
 }
 
 button{
-
-    margin-top:40px;
-
-    padding:18px 40px;
-
-    border:none;
-
-    border-radius:50px;
-
-    background:#5E4335;
-
+    background:#6b3f25;
     color:white;
-
-    font-size:16px;
-
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
     cursor:pointer;
-
-    transition:.35s;
-
-    box-shadow:0 20px 40px rgba(94,67,53,.20);
+    font-size:16px;
+    transition:.3s;
 
 }
 
 button:hover{
-
-    transform:translateY(-6px);
-
-    background:#765445;
+    background:#8b5938;
+    transform:translateY(-3px);
 
 }
 
 .imagem{
-
-    width:50%;
-
-    display:flex;
-
-    justify-content:center;
-
-}
-
-.imagem img{
-
-    width:500px;
-
-    border-radius:30px;
-
-    box-shadow:0 25px 60px rgba(0,0,0,.15);
-
-}
-
-section{
-    padding:80px;
+    flex:1;
     text-align:center;
 }
 
-section h2{
-    margin-bottom:20px;
+.imagem img{
+    width:100%;
+    max-width:430px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+.sabores{
+    width:90%;
+    max-width:1200px;
+    margin:90px auto;
+    text-align:center;
+}
+
+.sabores h2{
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+    margin-bottom:50px;
+
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#6b3f25;
+
+}
+
+.card p{
+    color:#6d5b4f;
+    line-height:1.6;
+
+}
+
+
+.sobre{
+    background:#f4e4d5;
+    padding:70px 20px;
+    text-align:center;
+
+}
+
+.sobre h2{
+    font-family:'Playfair Display', serif;
+    font-size:38px;
+    margin-bottom:25px;
+
+}
+
+.sobre p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+footer{
+    background:#5c3a21;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+    .texto h1{
+        font-size:38px;
+    }
+
+    nav{
+        display:none;
+    }
+
 }
